@@ -1,0 +1,24 @@
+# Secrets
+.env
+service_account.json
+credentials.json
+*.credentials.json
+data/google_token.json
+
+# Data (large; user-supplied) and generated artifacts — keep the folders, ignore contents
+data/raw/*
+data/text/*
+data/extracted/*
+data/supplier_map.json
+data/batch_state.json
+out/*.csv
+!**/.gitkeep
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# OS
+.DS_Store

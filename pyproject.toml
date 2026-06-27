@@ -1,0 +1,26 @@
+[project]
+name = "hubdoc-cost-extractor"
+version = "0.1.0"
+description = "Turn a folder of supplier-invoice PDFs into cost-per-SKU CSVs, cheaply."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40",
+    "pdfplumber>=0.11",
+    "pdf2image>=1.17",
+    "pytesseract>=0.3.13",
+    "pillow>=10.0",
+    "pandas>=2.2",
+    "gspread>=6.0",
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+    "google-api-python-client>=2.100",
+    "google-auth-oauthlib>=1.2",
+    "google-auth-httplib2>=0.2",
+]
+
+# This project is run as scripts (uv run python scripts/...), not installed as a
+# library, so it is a "virtual" uv project: `uv sync` installs the dependencies
+# above into .venv without trying to build/package the source tree.
+[tool.uv]
+package = false
